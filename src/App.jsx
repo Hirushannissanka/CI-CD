@@ -8,7 +8,7 @@ const learningPaths = [
   {
     icon: '⌘',
     label: 'AUTOMATION',
-    title: 'GitHub Actions',
+    title: 'GitHub ',
     description: 'Learn CI/CD automation and build workflows that ship your code with confidence.',
     color: 'violet',
     progress: 68,
